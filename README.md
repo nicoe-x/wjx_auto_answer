@@ -1,5 +1,5 @@
 # wjx_auto_answer
-魔改大佬的源码，根据自己的要求增加了年龄年级对照功能，有效性验证等功能；原贴：https://github.com/Zemelee/wjx
+核心代码部分来自上游，根据自己的要求增加了年龄年级对照功能，有效性验证等功能；原贴：https://github.com/Zemelee/wjx
 
 # 魔改部分
 0. 增加定时启动功能，在特定时间段自动填写
